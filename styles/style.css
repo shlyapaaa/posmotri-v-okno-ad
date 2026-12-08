@@ -41,7 +41,7 @@ html {
 
 .search-form {
   display: flex;
-  align-items: end;
+  align-items: start;
   justify-content: space-between;
   height: 54px;
 }
@@ -104,7 +104,9 @@ input[type="text"]::placeholder {
 }
 
 .search-form__pseudo-checkbox {
-  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 19px;
   height: 19px;
   border: 1px solid #fff;
@@ -113,18 +115,14 @@ input[type="text"]::placeholder {
 
 .search-form__checkbox:checked + .search-form__pseudo-checkbox::after {
   content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
   display: block;
-  width: 17px;
-  height: 17px;
-  border: 1px solid #000;
+  width: 15px;
+  height: 15px;
   background-color: #fff;
-  transform: translate(-50%, -50%);
 }
 
 .search-form__submit-button {
+  align-self: flex-end;
   padding: 6px 73.5px;
 }
 
